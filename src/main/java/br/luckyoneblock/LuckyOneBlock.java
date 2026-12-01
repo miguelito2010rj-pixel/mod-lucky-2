@@ -46,7 +46,7 @@ public class LuckyOneBlock implements ModInitializer {
 
     private static ResourceKey<Level> luckyDimension = Level.OVERWORLD;
 
-    private static String blockId = "minecraft:yellow_concrete";
+    private static String blockId = "minecraft:yellow_stained_glass";
 
     @Override
     public void onInitialize() {
